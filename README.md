@@ -58,7 +58,7 @@ const javier = {
 
 | | |
 |---|---|
-| 🥇 **Juegos Provinciales Tecnológicos 2026** | 1° puesto. Plataforma web + APK offline-first, accesible y con IA para evacuaciones durante el fenómeno El Niño. |
+| 🥇 **Juegos Provinciales Tecnológicos 2026**<br><sub>AI LAB Misión: Código Formosa</sub> | 1° puesto con [EvacuaFor](https://github.com/gonzalolrodriguez/evacuafor): plataforma web + APK offline para planificar evacuaciones ante la crecida del río Paraguay por El Niño. Líder de equipo y frontend web. |
 | 🥇 **FormosaHack 2025** | 1° puesto entre 50 equipos. Plataforma educativa inclusiva con comandos de voz. |
 | 🥈 **FormosaHack 2026** | 2° puesto. Asistente RAG por web y WhatsApp sobre oportunidades socioeconómicas. |
 | 🎓 **Instituto Politécnico Formosa** | Técnico Superior en Desarrollo de Software Multiplataforma (2026). |
